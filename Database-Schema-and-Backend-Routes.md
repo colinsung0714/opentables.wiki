@@ -2,7 +2,8 @@
 
 ## Database Schema
 
-![image](https://github.com/colinsung0714/opentables/assets/99006739/f3ecc02d-17e6-46e5-b9f9-b709aeeb53a0)
+![image](https://github.com/colinsung0714/opentables/assets/99006739/9ec35ea3-197b-4ac3-ab44-6bfd24ae64d8)
+
 
 # Backend Routes
 
