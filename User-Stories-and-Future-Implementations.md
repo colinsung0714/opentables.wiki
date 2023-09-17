@@ -5,7 +5,7 @@
 ### Sign Up
 
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-  * When I'm on the `/signup` page:
+  * When I click the `sign-up' button in user profile button:
     * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the sign-up form.
       * So that I can seamlessly access the site's functionality
@@ -16,9 +16,9 @@
 ### Log in
 
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-  * When I'm on the `/login` page:
+  * When I click the `log-in button' in user profile button:
     * I would like to be able to enter my email and password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the lob-up form.
+    * I would like the website to log me in upon successful completion of the log-up form.
       * So that I can seamlessly access the site's functionality
   * When I enter invalid data on the log-up form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
@@ -27,7 +27,7 @@
 ### Demo User
 
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
-  * When I'm on either the `/signup` or `/login` pages:
+  * When I'm on either the `user-profile-button`:
     * I can click on a Demo User button to log me in and allow me access as a normal user.
       * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
@@ -35,7 +35,7 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
+    * I can log out of my account and be redirected to a page.
       * So that I can easily log out to keep my information secure.
 
 ## Restaurant
@@ -43,19 +43,19 @@
 ### Create Restaurant
 
 * As a logged in user, I want to be able to create new Restaurant.
-  * When I'm on the `restaurants/new` page:
+  * When I'm on the `/restaurants/new` page:
     * I can upload restaurant picture, and new restaurant with name, phone number, street, city, state, country, description, categories, business hours.
 
 ### Update Restaurant
 
-* As a logged in user, I want to able to edit my restaurant by clicking an Edit button in user's restaurant page.
-  * When I'm on the `current/restaurants/:restaurantId/edit` page:
+* As a logged in user, I want to able to edit my restaurant by clicking an Update button in user's manage restaurant page.
+  * When I'm on the `/user/:userId/restaurants` page:
     * I can edit restaurant informations.
 
 ### Delete Restaurant
 
-* As a logged in user, I want to be able to delete my restaurant by clicking an delete in user's restaurant page.
-  * When I'm on the `current/restaurants/:restaurantId/` page:
+* As a logged in user, I want to be able to delete my restaurant by clicking an delete in user's manage restaurant page.
+  * When I'm on the `/user/:userId/restaurants` page:
     * I can click "Delete" to permanently delete restaurant.
 
 ## Reservation
@@ -63,50 +63,56 @@
 ### Create Reservation
 
 * As a logged in user, I want to be able to make new reservation for restaurant.
-  * When I'm on the `restaurants/:restaurantId` page:
+  * When I click 'Find a Time' on the `/restaurants/:restaurantId` page or '/user/:userId/restaurants/:restaurantId/reservations/new'':
     * I can make reservation with party size, date, time.
 
 ### Viewing Reservation
 
 * As a logged in user, I want to view all reservations.
-  * When I'm on the `current/reservations/` page:
+  * When I'm on the `/user/:userId/reservations` page:
     * I can view all reservations.
-
-* As a logged in user, I want to be able to view a specific reservation.
-  * When I'm on the `current/reservations/:reservationId` page:
-    * I can view the reservations information.
 
 ### Updating Reservation
 
-* As a logged in user, I want to be able to edit my reservation by clicking an Modify button in reservation detail page.
-  * When I'm on the `current/reservations/:reservationId`:
-    * I can click "Modify" to make changes to reservation information as date, time and party number.
+* As a logged in user, I want to be able to edit my reservation by clicking an Update Reservation button in manage reservation page.
+  * When I'm on the `/user/:userId/reservations`:
+    * I can click "Update Reservation" to make changes to reservation information as date, time and party number.
 
 ### Deleting Reservation
 
-* As a logged in user, I want to be able to cancle my reservation by clicking a Cancle button in reservation detail page.
-  * When I'm on the `current/reservations/:reservationId` page :
-    * I can click "Cancle" to permanently delete an reservation.
+* As a logged-in user, I would like the option to cancel my reservation by clicking on a 'Cancel Reservation' button on the manage reservation page, or delete a previous reservation by clicking on a 'Delete Reservation' button.
+  * When I'm on the `/user/:userId/reservations` page :
+    * I can click "Cancel Reservation" to permanently delete an upcoming reservation.
+    * I can click "Delete Reservation" to permanently delete an previous reservation.
 
-## Comments
 
-### Create A Comment
+## Review
 
-* As a logged in user, I want to be able to post a new comment.
-  * When I'm on the `/photos/:photoId` page:
-    * I can upload and post a new comment.
+### Create A Review
 
-### Viewing Comments
+* As a logged in user, I want to be able to post a new review.
+  * When I click 'Levave a Review' button on the '/user/:userId/reservation' page:
+    * I can upload and post a review.
 
-* As a logged in user, I want to view all comments on all photos, in reverse chronological order.
-  * When I'm on the `/photos/:photoId` page:
+### Viewing Review
+
+* As a logged in user, I can view my review on the restaurant page.
+  * When I'm on the `/restaurants/:restaurantId` page:
     * I can view all comments.
 
-### Deleting Comments
+### Update Review
 
-* As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the comment when I'm on the associated photo detail's page.
-  * When I'm on the `/photos/:photoId` page, and the comment's userId matches my id:
-    * I can click "Delete" to permanently delete a comment I have posted.
+* As a logged in user, I want to be able to update review by clicking a Update button on the '/restaurants/:restaurantId' page or by clicking a Update your Review button on the '/user/:userId/reservations' page.
+  * When I'm on the `/restaurants/:restaurantId` page:
+    * I can click "Update" to update a review I have posted.
+  * When I'm on the `/restaurants/:restaurantId` page:
+    * I can click "Update your Review" to update a review I have posted.
+
+### Deleting Review
+
+* As a logged in user, I want to be able to delete review by clicking a Delete button on the 'restaurants/:restaurantId' page.
+  * When I'm on the `/restaurants/:restaurantId` page:
+    * I can click "Delete" to permanently delete a review I have posted.
 
 ## Future Implementations
 
