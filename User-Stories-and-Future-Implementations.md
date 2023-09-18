@@ -114,21 +114,41 @@
   * When I'm on the `/restaurants/:restaurantId` page:
     * I can click "Delete" to permanently delete a review I have posted.
 
-## Future Implementations
-
-### Menu
-
-* As a logged in user, can add, update, delete their own restaurants menu  
-
-### Review
-
-* As a logged in user, I want to add, delete review for restaurant.
 
 
-## Bonus Features
+## Menu and Menu Items
 
-### AWS Implementation
-* Logged in users can upload their restaurant and food pictures.
+### Create A Menu and Menu Items
 
-### Google Map API
-* Logged in users can see the location in google map.
+* As a logged in user, I want to be able to add a new menu and Menu items for my restaurant.
+  * When I click 'New Menu' button on the '/user/:userId/menus' page:
+    * I can upload and post a menu with menu items.
+
+### Viewing Menu
+
+* As a logged in user, I can view my menu and menu items on the restaurant page.
+  * When I'm on the `/restaurants/:restaurantId` page:
+    * I can view menu item and menu.
+
+### Update Menu
+
+* As a logged in user, I want to be able to update menu and munu items by clicking a Update Menu button on the '/restaurants/:restaurantId' page.
+  * When I'm on the `/restaurants/:restaurantId` page:
+    * I can click "Update Menu" to update a menu and menu items.
+
+### Deleting Menu and Menu Items
+
+* As a logged in user, I want to be able to Delete Menu by clicking a Delete button on the 'restaurants/:restaurantId' page.
+  * When I'm on the `/restaurants/:restaurantId` page:
+    * I can click "Delete" to permanently delete a Menu.
+
+* As a logged in user, I want to be able to Delete Menu Items by clicking a Delete Item button on the 'restaurants/:restaurantId/menus' page.
+  * When I'm on the `/restaurants/:restaurantId/menus` page:
+    * I can click "Delete Item" to permanently delete a Menu.
+
+
+
+
+
+
+
