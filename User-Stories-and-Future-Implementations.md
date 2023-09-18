@@ -76,7 +76,7 @@
 
 * As a logged in user, I want to be able to edit my reservation by clicking an Update Reservation button in manage reservation page.
   * When I'm on the `/user/:userId/reservations`:
-    * I can click "Update Reservation" to make changes to reservation information as date, time and party number.
+    * I can click "Modify Reservation" to make changes to reservation information as date, time and party number.
 
 ### Deleting Reservation
 
